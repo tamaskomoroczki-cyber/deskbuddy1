@@ -17,7 +17,7 @@ void setup() {
     Serial.begin(115200);
     delay(200);
 
-    tft.initR(INITR_BLACKTAB);
+    tft.initR(INITR_GREENTAB);
     tft.setRotation(3);
     tft.fillScreen(ST77XX_BLACK);
 
