@@ -28,4 +28,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: DeskBuddy-Firmware
-          path: DeskBuddy_Display_Test_Source/DeskBuddy_Display_Test/.pio/build/esp32-s3-n16r8/firmware.bin
+          path: DeskBuddy_Display_Test_Source/DeskBuddy_Display_Test/.pio/build/esp32-s3-n16r8/*.bin
